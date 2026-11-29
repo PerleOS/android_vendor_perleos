@@ -34,5 +34,4 @@ TARGET_BOOTANIMATION := vendor/perleos/bootanimation/bootanimation.zip
 
 PRODUCT_PACKAGES += \
     PerleOSLauncher3Overlay \
-    PerleOSRemovePackages \
     PerleOSSystemUIOverlay
