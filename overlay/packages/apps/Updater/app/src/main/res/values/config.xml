@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The PerleOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Header card colours, from the pearl of the PerleOS logo: a deep blue-violet base with
+         white text (contrast about 7:1), a lighter pattern and the logo's lavender sheen. -->
+    <color name="brand_primary">#4A5683</color>
+    <color name="brand_pattern">#6B77A3</color>
+    <color name="brand_sheen">#E3DAF3</color>
+</resources>
