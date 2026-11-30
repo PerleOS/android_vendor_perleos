@@ -13,10 +13,11 @@
 $(call inherit-product, vendor/microg/microg.mk)
 
 # Version, in the LineageOS scheme: <major>.<minor>-<date>-<build type>-<device>,
-# e.g. 0.1-20261113-UNOFFICIAL-j706f. The build type stays UNOFFICIAL until builds
-# are signed with PerleOS keys.
-PERLEOS_VERSION_MAJOR := 0
-PERLEOS_VERSION_MINOR := 1
+# e.g. 1.0-20261201-UNOFFICIAL-j706f. The build type stays UNOFFICIAL: LineageOS uses
+# the other types for its official builds, and the Updater offers only entries of the same
+# type.
+PERLEOS_VERSION_MAJOR := 1
+PERLEOS_VERSION_MINOR := 0
 ifeq ($(LINEAGE_VERSION_SUFFIX),)
 $(error vendor/perleos/config/common.mk must be read after vendor/lineage/config/version.mk)
 endif
