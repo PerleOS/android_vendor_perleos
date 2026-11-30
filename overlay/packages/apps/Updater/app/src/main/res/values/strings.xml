@@ -4,17 +4,21 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- PerleOS update feed, one JSON file per device in the Updater format. It is served by
-         the SourceForge project web host because the Updater fetches the feed without
-         following redirects; the packages it lists are on the project's file host, whose
-         download links redirect to a mirror. -->
-    <string name="updater_server_url" translatable="false">https://perleos-builds.sourceforge.io/updater/{device}.json</string>
+    <!-- PerleOS update feed, one JSON file per device in the Updater format, kept in the
+         PerleOS/updates repository on the branch of this release line. The Updater fetches the
+         feed without following redirects, and raw.githubusercontent.com serves the file
+         directly. Renaming the repository, the branch or the file breaks updates for every
+         build released with this address. -->
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/PerleOS/updates/lineage-24.0/{device}.json</string>
 
-    <!-- Packages and their release notes are kept in one folder per device; the notes say how
-         to move to a new major version, which the Updater does not install. -->
-    <string name="menu_downloads_url" translatable="false">https://sourceforge.net/projects/perleos-builds/files/<xliff:g id="device_name">%1$s</xliff:g>/</string>
-    <string name="blocked_update_info_url" translatable="false">https://sourceforge.net/projects/perleos-builds/files/<xliff:g id="device_name">%1$s</xliff:g>/</string>
-    <string name="menu_changelog_url" translatable="false">https://sourceforge.net/projects/perleos-builds/files/<xliff:g id="device_name">%1$s</xliff:g>/</string>
+    <!-- Packages are generic packages of the GitLab project ThePackrats/perleos-builds; their
+         download URLs are listed in the feed. -->
+    <string name="menu_downloads_url" translatable="false">https://gitlab.com/ThePackrats/perleos-builds/-/packages</string>
+
+    <!-- Release notes live next to the feed, one file per device; they also explain the manual
+         install of a new Android version, which the Updater blocks. -->
+    <string name="menu_changelog_url" translatable="false">https://github.com/PerleOS/updates/blob/lineage-24.0/<xliff:g id="device_name">%1$s</xliff:g>_changelog.md</string>
+    <string name="blocked_update_info_url" translatable="false">https://github.com/PerleOS/updates/blob/lineage-24.0/<xliff:g id="device_name">%1$s</xliff:g>_changelog.md</string>
     <string name="report_issue_url" translatable="false">https://github.com/PerleOS/issues/issues</string>
-    <string name="header_download_url" translatable="false">sourceforge.net/projects/perleos-builds</string>
+    <string name="header_download_url" translatable="false">gitlab.com/ThePackrats/perleos-builds</string>
 </resources>
