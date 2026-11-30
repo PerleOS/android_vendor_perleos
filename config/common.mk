@@ -22,10 +22,11 @@ $(error vendor/perleos/config/common.mk must be read after vendor/lineage/config
 endif
 PERLEOS_VERSION := $(PERLEOS_VERSION_MAJOR).$(PERLEOS_VERSION_MINOR)-$(LINEAGE_VERSION_SUFFIX)
 
-# Settings > About shows ro.lineage.display.version under the "PerleOS version" label
-# (vendor/perleos/overlay). ro.lineage.version keeps the LineageOS base version.
-LINEAGE_DISPLAY_VERSION := $(PERLEOS_VERSION)
-
+# Settings > About shows ro.perleos.version under the "PerleOS version" label
+# (vendor/perleos/overlay, and the PerleOS fork of packages/apps/Settings).
+# ro.lineage.version and ro.lineage.display.version keep the LineageOS base version:
+# vendor/lineage/config/version.mk expands them into the product properties before
+# this file is read, and the build refuses a second value for the same property.
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.perleos.version=$(PERLEOS_VERSION)
 
